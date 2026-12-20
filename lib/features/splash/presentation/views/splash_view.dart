@@ -71,7 +71,7 @@ class _SplashViewState extends State<SplashView>
   void navigateToHome() {
     Future.delayed(Duration(seconds: 3), () {
       Get.to(
-        () => HomeView,
+        () => const HomeView(),
         transition: Transition.fade,
         duration: kTransitionDuration,
       );
